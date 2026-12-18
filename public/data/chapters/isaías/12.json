@@ -7,7 +7,7 @@
   "verses": [
     {
       "number": 1,
-      "text": "E dizes tu. No dia o ele. Faço eu manufletir. Yahweh. Que encolerizas tu. Em mim. Volta. O encolerizamento de ti. E sobre-ofegas tu eu.",
+      "text": "E dizes tu. No dia. O ele. Faço eu manufletir. Yahweh. Que encolerizas tu. Em mim. Volta. O encolerizamento de ti. E sobre-ofegas tu eu.",
       "lines": [
         {
           "line_index": 0,
@@ -16,41 +16,46 @@
         },
         {
           "line_index": 1,
-          "text": "No dia o ele.",
-          "raw_html": "<p class=\"wp-block-paragraph\">No dia o ele.</p>"
+          "text": "No dia.",
+          "raw_html": "<p class=\"wp-block-paragraph\">No dia.</p>"
         },
         {
           "line_index": 2,
+          "text": "O ele.",
+          "raw_html": "<p class=\"wp-block-paragraph\">O ele.</p>"
+        },
+        {
+          "line_index": 3,
           "text": "Faço eu manufletir.",
           "raw_html": "<p class=\"wp-block-paragraph\">Faço eu manufletir.</p>"
         },
         {
-          "line_index": 3,
+          "line_index": 4,
           "text": "Yahweh.",
           "raw_html": "<p class=\"wp-block-paragraph\">Yahweh.</p>"
         },
         {
-          "line_index": 4,
+          "line_index": 5,
           "text": "Que encolerizas tu.",
           "raw_html": "<p class=\"wp-block-paragraph\">Que encolerizas tu.</p>"
         },
         {
-          "line_index": 5,
+          "line_index": 6,
           "text": "Em mim.",
           "raw_html": "<p class=\"wp-block-paragraph\">Em mim.</p>"
         },
         {
-          "line_index": 6,
+          "line_index": 7,
           "text": "Volta.",
           "raw_html": "<p class=\"wp-block-paragraph\">Volta.</p>"
         },
         {
-          "line_index": 7,
+          "line_index": 8,
           "text": "O encolerizamento de ti.",
           "raw_html": "<p class=\"wp-block-paragraph\">O encolerizamento de ti.</p>"
         },
         {
-          "line_index": 8,
+          "line_index": 9,
           "text": "E sobre-ofegas tu eu.",
           "raw_html": "<p class=\"wp-block-paragraph\">E sobre-ofegas tu eu.</p>"
         }
@@ -119,7 +124,7 @@
     },
     {
       "number": 3,
-      "text": "E extraem eles. Águas. Em pulo. Desde os olhadouros da salvação.",
+      "text": "E extraem eles. Aquosos. Em pulo. Desde os olhadouros da salvação.",
       "lines": [
         {
           "line_index": 0,
@@ -128,8 +133,8 @@
         },
         {
           "line_index": 1,
-          "text": "Águas.",
-          "raw_html": "<p class=\"wp-block-paragraph\">Águas.</p>"
+          "text": "Aquosos.",
+          "raw_html": "<p class=\"wp-block-paragraph\">Aquosos.</p>"
         },
         {
           "line_index": 2,
